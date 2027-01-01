@@ -1,5 +1,7 @@
 # Event Snapshot Recorder by Lutarym
 
+**English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [日本語](README.ja.md)
+
 A Home Assistant integration that logs every doorbell press, takes a camera snapshot on each press and deletes the snapshots after a configurable number of days.
 
 It is the backend for the [Doorbell Camera Card by Lutarym](https://github.com/Lutarym/Doorbell-Camera-by-Lutarym).
@@ -11,7 +13,7 @@ It is the backend for the [Doorbell Camera Card by Lutarym](https://github.com/L
 - Snapshots are deleted automatically after the configured number of days
 - Press log is kept for one year, independent of the recorder settings
 - Snapshots are stored outside the `www` folder and are only available to logged in users
-- Setup and options completely in the UI
+- Setup and options completely in the UI, in German, English, French and Japanese
 
 ## Installation
 
