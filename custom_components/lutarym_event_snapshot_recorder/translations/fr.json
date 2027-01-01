@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Event Snapshot Recorder by Lutarym",
+        "description": "Choisissez la sonnette, la caméra et la durée de conservation des images.",
+        "data": {
+          "doorbell_entity": "Entité de la sonnette",
+          "camera_entity": "Entité de la caméra",
+          "retention_days": "Conserver les images (jours)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Cette sonnette est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Event Snapshot Recorder by Lutarym",
+        "data": {
+          "camera_entity": "Entité de la caméra",
+          "retention_days": "Conserver les images (jours)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Event Snapshot Recorder by Lutarym",
+        "description": "ドアベル、カメラ、カメラ画像の保存期間を選択してください。",
+        "data": {
+          "doorbell_entity": "ドアベルのエンティティ",
+          "camera_entity": "カメラのエンティティ",
+          "retention_days": "画像の保存期間(日)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "このドアベルはすでに設定されています。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Event Snapshot Recorder by Lutarym",
+        "data": {
+          "camera_entity": "カメラのエンティティ",
+          "retention_days": "画像の保存期間(日)"
+        }
+      }
+    }
+  }
+}

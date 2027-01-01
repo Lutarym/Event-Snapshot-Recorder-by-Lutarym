@@ -230,6 +230,19 @@ def _find(hass: HomeAssistant, entity_id: str) -> DoorbellLog | None:
     return None
 
 
+_NOT_FOUND = {
+    "de": "Keine Event Snapshot Recorder Einrichtung für diese Entität",
+    "en": "No Event Snapshot Recorder setup for this entity",
+    "fr": "Aucune configuration Event Snapshot Recorder pour cette entité",
+    "ja": "このエンティティのEvent Snapshot Recorder設定がありません",
+}
+
+
+def _not_found_text(language: str | None) -> str:
+    """Meldung in der Systemsprache, sonst auf Englisch."""
+    return _NOT_FOUND.get((language or "de").split("-")[0].lower(), _NOT_FOUND["en"])
+
+
 @websocket_api.websocket_command(
     {
         vol.Required("type"): "lutarym_event_snapshot_recorder/presses",
@@ -244,7 +257,7 @@ def ws_presses(
     doorbell = _find(hass, msg["entity_id"])
     if doorbell is None:
         connection.send_error(
-            msg["id"], "not_found", "Keine Event Snapshot Recorder Einrichtung für diese Entität"
+            msg["id"], "not_found", _not_found_text(hass.config.language)
         )
         return
     connection.send_result(
