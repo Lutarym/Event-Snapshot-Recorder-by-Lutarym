@@ -2,7 +2,7 @@
 
 A Home Assistant integration that logs every doorbell press, takes a camera snapshot on each press and deletes the snapshots after a configurable number of days.
 
-It is the backend for the [Doorbell Camera Card by Lutarym](https://github.com/YOUR_GITHUB_USER/doorbell-camera-card-by-lutarym).
+It is the backend for the [Doorbell Camera Card by Lutarym](https://github.com/Lutarym/Doorbell-Camera-by-Lutarym).
 
 ## Features
 
@@ -48,3 +48,7 @@ Removing the integration deletes all snapshots and the press log.
 - For `binary_sensor` and similar entities, only the change to `on` counts as a press.
 - For `event` entities, every new event counts as a press.
 - Expired snapshots are deleted every hour and right after the retention is changed.
+
+## License
+
+GNU General Public License v3.0 (GPL-3.0), see [LICENSE](LICENSE).

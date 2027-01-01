@@ -1,13 +1,13 @@
 {
   "domain": "lutarym_event_snapshot_recorder",
   "name": "Event Snapshot Recorder by Lutarym",
-  "codeowners": ["@YOUR_GITHUB_USER"],
+  "codeowners": ["@Lutarym"],
   "config_flow": true,
   "dependencies": ["http", "websocket_api", "camera"],
-  "documentation": "https://github.com/YOUR_GITHUB_USER/event-snapshot-recorder-by-lutarym",
+  "documentation": "https://github.com/Lutarym/Event-Snapshot-Recorder-by-Lutarym",
   "integration_type": "service",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/YOUR_GITHUB_USER/event-snapshot-recorder-by-lutarym/issues",
+  "issue_tracker": "https://github.com/Lutarym/Event-Snapshot-Recorder-by-Lutarym/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

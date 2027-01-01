@@ -22,6 +22,7 @@ from homeassistant.components import websocket_api
 from homeassistant.components.camera import async_get_image
 from homeassistant.components.http import KEY_HASS, HomeAssistantView
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import STATE_UNAVAILABLE
 from homeassistant.core import Event, EventStateChangedData, HomeAssistant, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import config_validation as cv
@@ -140,10 +141,13 @@ class DoorbellLog:
         if new is None or old is None:
             return
         if self.doorbell.startswith("event."):
-            # Event Entität: jeder neue gültige Zeitstempel ist ein Klingeln
+            # Event Entität: jeder neue gültige Zeitstempel ist ein Klingeln.
+            # "unknown" heißt, dass es noch nie geklingelt hat, der Wechsel von
+            # dort ist das erste Klingeln. Nach "unavailable" erscheint dagegen
+            # nur der alte Zeitstempel wieder.
             pressed = (
                 new.state not in INVALID_STATES
-                and old.state not in INVALID_STATES
+                and old.state != STATE_UNAVAILABLE
                 and new.state != old.state
             )
         else:
