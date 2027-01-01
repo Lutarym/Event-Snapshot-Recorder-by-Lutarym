@@ -15,7 +15,6 @@ jobs:
         with:
           category: "integration"
           # Noch offen im Repo, nach dem Ergaenzen hier entfernen.
-          ignore: "description topics"
   validate-hassfest:
     runs-on: "ubuntu-latest"
     steps:
