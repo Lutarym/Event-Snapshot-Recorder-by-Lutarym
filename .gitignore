@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
