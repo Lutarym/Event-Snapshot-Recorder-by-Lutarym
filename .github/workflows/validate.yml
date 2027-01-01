@@ -14,7 +14,6 @@ jobs:
         uses: "hacs/action@main"
         with:
           category: "integration"
-          # Noch offen im Repo, nach dem Ergaenzen hier entfernen.
   validate-hassfest:
     runs-on: "ubuntu-latest"
     steps:
